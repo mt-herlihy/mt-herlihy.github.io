@@ -22,14 +22,14 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "IMG_3728.jpeg"
+  avatar           : "lsu_headshot_2026.jpg"
   name             : "Morrgan T. Herlihy"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Candidate in Political Science and Social Data Analytics"
-  location         : "State College, PA"
-  employer         : "Penn State University"
+  bio              : "Assistant Professor, Department of Political Science"
+  location         : "Baton Rouge, LA"
+  employer         : "Louisiana State University"
   uri              : # URL
-  email            : "mth5492@psu.edu" 
+  email            : "morrgan.herlihy@lsu.edu" 
 
   # Academic websites
   academia         : # URL
